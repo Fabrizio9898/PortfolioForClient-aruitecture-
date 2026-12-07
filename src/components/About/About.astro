@@ -1,35 +1,8 @@
 ---
 // components/About/About.astro
-import { Image } from "astro:assets";
-import logo from "../../assets/logoforportfolio.svg"; // tu archivo exportado de Craft
 ---
 
-<div class="grid grid-cols-1 gap-10 md:grid-cols-2 md:items-start md:gap-x-6">
-
-  <!-- CAJA CON IMAGEN -->
-  <div class="relative aspect-square w-full">
-
-    <!-- Grilla fina -->
-    <div
-      aria-hidden="true"
-      class="absolute inset-0 opacity-40
-             bg-[linear-gradient(to_right,var(--color-border)_1px,transparent_1px),linear-gradient(to_bottom,var(--color-border)_1px,transparent_1px)]
-             bg-size-[12.5%_12.5%]"
-    ></div>
-
-    <!-- Imagen: recortada, no deformada -->
-    <Image
-      src={logo}
-      alt="Logo del estudio"
-      class="absolute inset-0 h-full w-full object-cover"
-    />
-
-    <!-- Esquinas -->
-    <span aria-hidden="true" class="absolute left-0 top-0 size-4 border-l border-t border-(--color-foreground)"></span>
-    <span aria-hidden="true" class="absolute right-0 top-0 size-4 border-r border-t border-(--color-foreground)"></span>
-    <span aria-hidden="true" class="absolute bottom-0 left-0 size-4 border-b border-l border-(--color-foreground)"></span>
-    <span aria-hidden="true" class="absolute bottom-0 right-0 size-4 border-b border-r border-(--color-foreground)"></span>
-  </div>
+<div class="grid grid-cols-1 gap-10">
 
   <!-- TEXTO -->
   <div class="flex flex-col gap-10">
