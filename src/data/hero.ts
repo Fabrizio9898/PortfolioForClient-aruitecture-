@@ -10,7 +10,7 @@ export const heroSlots = [
   {
     first: {
       type: "text",
-      lines: ["Federico", "Dávalos"],
+      lines: ["Arista", "Arquitectura"],
     },
     second: {
       type: "image",
