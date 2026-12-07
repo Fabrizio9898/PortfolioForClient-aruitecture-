@@ -1,5 +1,5 @@
 export const site = {
-  url: new URL(import.meta.env.PUBLIC_SITE_URL ?? "http://localhost:4321"),
+  url: new URL(import.meta.env.PUBLIC_SITE_URL ?? "https://portfolioforarquitecture.vercel.app"),
   title: "Architecture Portfolio",
   description: "Selected architectural projects and practice information.",
   architect: {
