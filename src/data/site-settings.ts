@@ -1,7 +1,7 @@
 import type { SiteSettings } from "./payload/site-settings";
 
 // Ajustes locales (copiados de lo que estaba cargado en Payload).
-const whatsapp = "5491136830704";
+const whatsapp = "5491166625985";
 const whatsappText =
   "Hola, vi el portfolio de Arista Arquitectura y me gustaría hablar de un proyecto.";
 
