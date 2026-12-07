@@ -1,4 +1,4 @@
-import { getSiteSettings } from "../data/payload/site-settings";
+import { getSiteSettings } from "../data/site-settings";
 
 export const settings = await getSiteSettings();
 
